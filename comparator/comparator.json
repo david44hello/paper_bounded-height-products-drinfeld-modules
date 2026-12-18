@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DrinfeldBoundedHeight",
+  "definition_names": [],
+  "theorem_names": [
+    "DrinfeldBoundedHeight.lemma_2_1_i",
+    "DrinfeldBoundedHeight.lemma_2_1_i_indep",
+    "DrinfeldBoundedHeight.lemma_2_1_ii",
+    "DrinfeldBoundedHeight.lemma_2_1_iii",
+    "DrinfeldBoundedHeight.lemma_2_1_iv",
+    "DrinfeldBoundedHeight.prop_2_2_iv",
+    "DrinfeldBoundedHeight.prop_2_5",
+    "DrinfeldBoundedHeight.prop_2_5_elim",
+    "DrinfeldBoundedHeight.thm_3_1_i",
+    "DrinfeldBoundedHeight.thm_3_1_ii",
+    "DrinfeldBoundedHeight.thm_3_1_iii",
+    "DrinfeldBoundedHeight.thm_3_2",
+    "DrinfeldBoundedHeight.eq_4_2",
+    "DrinfeldBoundedHeight.prop_4_1",
+    "DrinfeldBoundedHeight.prop_4_1_full",
+    "DrinfeldBoundedHeight.prop_4_1_exists",
+    "DrinfeldBoundedHeight.prop_4_1_g1",
+    "DrinfeldBoundedHeight.sec_4_2_reduction",
+    "DrinfeldBoundedHeight.thm_1_2_exists",
+    "DrinfeldBoundedHeight.thm_1_1_from_1_2",
+    "DrinfeldBoundedHeight.prop_5_2",
+    "DrinfeldBoundedHeight.prop_5_2_B1",
+    "DrinfeldBoundedHeight.thm_1_6_ii_frobenius",
+    "DrinfeldBoundedHeight.thm_1_6_ii_tp",
+    "DrinfeldBoundedHeight.thm_1_6_ii_not_stable",
+    "DrinfeldBoundedHeight.thm_1_6_ii_stable",
+    "DrinfeldBoundedHeight.thm_1_6_ii_dense_torsion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
